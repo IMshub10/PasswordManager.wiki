@@ -1,0 +1,1 @@
+ No data is shared used or shared outside of the app.
