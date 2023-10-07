@@ -27,7 +27,7 @@ Offline Operation: Password Manager operates entirely offline. Your data is stor
 
 5. Data Sharing
 
-No Data Transmission: We do not transmit your personal information over the internet. Your data is stored and processed offline on your device.
+We do not transmit your personal information over the internet. Your data is stored and processed offline on your device.
 
 
 6. Your Choices
