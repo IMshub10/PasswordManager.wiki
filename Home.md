@@ -2,7 +2,10 @@ Data Privacy Policy for Password Manager App
 
 Last Updated: 7-10-2023
 
-Welcome to Password Manager! We are committed to protecting your privacy and providing you with a safe and secure user experience. This Data Privacy Policy outlines the types of personal information we collect, how it is used, and the measures we take to safeguard your data. Please note that Password Manager operates entirely offline and does not transmit any data over the internet.
+Welcome to Password Manager! 
+
+We are committed to protecting your privacy and providing you with a safe and secure user experience. This Data Privacy Policy outlines the types of personal information we collect, how it is used, and the measures we take to safeguard your data. 
+Please note that Password Manager operates entirely offline and does not transmit any data over the internet.
 
 User Account Information: We collect and store the usernames and passwords you input into the app. This data is encrypted and stored locally on your device.
 App Usage Data: We may collect non-personal information about how you use the app to improve our services. This data is collected anonymously and cannot be used to identify you personally.
@@ -11,6 +14,7 @@ Device Information: We may collect information about your device, such as the de
 We use your account information to provide you with the password management services and continuously improve our app.
 
 Encryption: Your account information is encrypted and stored locally on your device. The local database is protected with a strong cipher and cannot be accessed without the correct password.
+
 Offline Operation: Password Manager operates entirely offline. Your data is stored and processed locally on your device and is not transmitted over the internet.
 
 We do not transmit your personal information over the internet. Your data is stored and processed offline on your device.
