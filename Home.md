@@ -16,7 +16,7 @@ Device Information: We may collect information about your device, such as the de
 
 3. How We Use Your Information
 
-To Provide and Improve Services: We use your account information to provide you with the password management services and continuously improve our app.
+We use your account information to provide you with the password management services and continuously improve our app.
 
 
 4. Data Security
