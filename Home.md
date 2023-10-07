@@ -8,7 +8,9 @@ We are committed to protecting your privacy and providing you with a safe and se
 Please note that Password Manager operates entirely offline and does not transmit any data over the internet.
 
 User Account Information: We collect and store the usernames and passwords you input into the app. This data is encrypted and stored locally on your device.
+
 App Usage Data: We may collect non-personal information about how you use the app to improve our services. This data is collected anonymously and cannot be used to identify you personally.
+
 Device Information: We may collect information about your device, such as the device model, operating system version, and unique device identifiers, to provide you with the best possible user experience.
 
 We use your account information to provide you with the password management services and continuously improve our app.
