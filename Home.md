@@ -48,5 +48,3 @@ This app is open source, you can find it here ---> "https://github.com/IMshub10/
 If you have any questions, concerns, or requests regarding your data privacy, please contact us at mehershubham.work@gmail.com.
 
 Thank you for using Password Manager!
-
-Make sure to customize the policy further if there are any additional details specific to your app's functionality or user interactions. Always consult legal professionals to ensure compliance with relevant data protection laws and regulations in your jurisdiction.
