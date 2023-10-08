@@ -9,18 +9,23 @@ We are committed to protecting your privacy and providing you with a safe and se
 1. Information We Collect
 
 User Account Information: We collect and store the usernames and passwords you input into the app. This data is encrypted and stored locally on your device.
+
 Phone Numbers: We may collect and store phone numbers associated with specific accounts for authentication and account recovery purposes. This data is encrypted and stored locally on your device.
+
 App Usage Data: We may collect non-personal information about how you use the app to improve our services. This data is collected anonymously and cannot be used to identify you personally.
+
 Device Information: We may collect information about your device, such as the device model, operating system version, and unique device identifiers, to provide you with the best possible user experience.
 
 2. How We Use Your Information
 
 To Provide and Improve Services: We use your account information, including phone numbers, to provide you with the password management services and continuously improve our app.
+
 To Personalize Your Experience: We may use app usage data to personalize your experience, such as providing tailored recommendations and features.
 
 3. Data Security
 
 Encryption: Your account information, including phone numbers, is encrypted and stored locally on your device. The local database is protected with a strong cipher and cannot be accessed without the correct password.
+
 Offline Operation: Password Manager operates entirely offline. Your data is stored and processed locally on your device and is not transmitted over the internet.
 
 4. Data Sharing
