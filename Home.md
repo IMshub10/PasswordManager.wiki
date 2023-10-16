@@ -2,11 +2,11 @@ Data Privacy Policy for Password Manager App
 
 Last Updated: 8-10-2023
 
-# Welcome to Password Manager!
+**Welcome to Password Manager!**
 
 We are committed to protecting your privacy and providing you with a safe and secure user experience. This Data Privacy Policy outlines the types of personal information we collect, how it is used, and the measures we take to safeguard your data. Please note that Password Manager operates entirely offline and does not transmit any data over the internet.
 
-### Information We Collect
+**Information We Collect**
 
 User Account Information: We collect and store the usernames and passwords you input into the app. This data is encrypted and stored locally on your device.
 
@@ -20,31 +20,36 @@ Link to privacy policy of third party service providers used by the app
 *   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
 *   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 
-### How We Use Your Information
+**How We Use Your Information**
 
 To Provide and Improve Services: We use your account information, to provide you with the password management services and continuously improve our app.
 
-###  Data Security
+**Data Security**
 
 Encryption: Your account information, is encrypted and stored locally on your device. The local database is protected with a strong cipher and cannot be accessed without the correct password.
 
 Offline Operation: Password Manager operates entirely offline. Your data is stored and processed locally on your device and is not transmitted over the internet.
 
-### Data Sharing
+**Links to Other Sites**
+
+This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+
+
+**Data Sharing**
 
 No Data Transmission: We do not transmit your personal information, over the internet. Your data is stored and processed offline on your device.
 
-### Your Choices
+**Your Choices**
 
 Access and Update: You can access and update your account information, within the app at any time.
 
 Deletion: You can delete your account and all associated data, from the app.
 
-### Changes to This Policy
+**Changes to This Policy**
 
 We may update this Data Privacy Policy to reflect changes in our practices or for other operational, legal, or regulatory reasons. We will provide notice of any material changes.
 
-### Contact Us
+**Contact Us**
 
 If you have any questions, concerns, or requests regarding your data privacy, please contact us at [mehershubham.work@gmail.com](mailto:mehershubham.work@gmail.com).
 
