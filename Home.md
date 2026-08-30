@@ -1,56 +1,95 @@
-Data Privacy Policy for Password Manager App
+# Privacy Policy for Password Manager
 
-Last Updated: 8-10-2023
+Last updated: 30 August 2026
 
-**Welcome to Password Manager!**
+Password Manager is designed to help users store and manage password-related information on their own device. This Privacy Policy explains what data the app stores locally, what limited data may be collected by third-party services used by the app, and how that data is handled.
 
-We are committed to protecting your privacy and providing you with a safe and secure user experience. This Data Privacy Policy outlines the types of personal information we collect, how it is used, and the measures we take to safeguard your data. Please note that Password Manager operates entirely offline and does not transmit any data over the internet.
+## Information Stored Locally on Your Device
 
-**Information We Collect**
+Password Manager stores the information you enter into the app, including:
 
-User Account Information: We collect and store the usernames and passwords you input into the app. This data is encrypted and stored locally on your device.
+- Name/profile label used inside the app
+- Vault item names
+- Website or service addresses
+- Usernames, mobile numbers, card numbers, or similar login identifiers entered by you
+- Passwords
+- Notes
+- Tags
+- Generated password history
+- PIN and biometric preference settings
 
-App Usage Data: We may collect non-personal information about how you use the app to improve our services. This data is collected anonymously and cannot be used to identify you personally.
+This vault data is stored locally on your device. The app uses local encrypted storage, including an encrypted database and encrypted preferences, to help protect this information.
 
-The app does use third party services that may collect information used to identify you.
+Your vault data is not uploaded to our servers. Password Manager does not provide a cloud sync service or server-side account system.
 
-Link to privacy policy of third party service providers used by the app
+## File Import and Export
 
-*   [Google Play Services](https://www.google.com/policies/privacy/)
-*   [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
-*   [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
+Password Manager allows you to export and import encrypted vault files. Exported files are created only when you choose to export them. You are responsible for storing, sharing, or deleting exported files.
 
-**How We Use Your Information**
+The export file key is required to decrypt exported data. If the key is lost, the exported file cannot be decrypted.
 
-To Provide and Improve Services: We use your account information, to provide you with the password management services and continuously improve our app.
+## Data Collected by Third-Party Services
 
-**Data Security**
+Password Manager uses Google Firebase services to help monitor app reliability and understand general app usage. These services may collect and process limited data from your device, including:
 
-Encryption: Your account information, is encrypted and stored locally on your device. The local database is protected with a strong cipher and cannot be accessed without the correct password.
+- Crash logs
+- Diagnostics
+- Other app performance data
+- App interactions
+- Device or other identifiers, such as Firebase installation identifiers or app instance identifiers
+- Device and app metadata, such as app version, device model, operating system version, and language
+- Approximate location inferred from IP address
 
-Offline Operation: Password Manager operates entirely offline. Your data is stored and processed locally on your device and is not transmitted over the internet.
+This data is used for analytics, crash diagnosis, performance monitoring, reliability improvements, and maintaining app functionality.
 
-**Links to Other Sites**
+Password Manager uses the following third-party services:
 
-This Service may contain links to other sites. If you click on a third-party link, you will be directed to that site. Note that these external sites are not operated by us. Therefore, we strongly advise you to review the Privacy Policy of these websites. We have no control over and assume no responsibility for the content, privacy policies, or practices of any third-party sites or services.
+- [Google Play Services](https://www.google.com/policies/privacy/)
+- [Google Analytics for Firebase](https://firebase.google.com/policies/analytics)
+- [Firebase Crashlytics](https://firebase.google.com/support/privacy/)
 
+These services process data according to their own privacy policies and security practices.
 
-**Data Sharing**
+## Data Sharing
 
-No Data Transmission: We do not transmit your personal information, over the internet. Your data is stored and processed offline on your device.
+We do not sell your personal information.
 
-**Your Choices**
+We do not share your vault data with third parties.
 
-Access and Update: You can access and update your account information, within the app at any time.
+Limited diagnostic, analytics, performance, app interaction, approximate location, and device identifier data may be processed by Google Firebase services on our behalf to provide analytics and crash reporting functionality.
 
-Deletion: You can delete your account and all associated data, from the app.
+We do not use this data for advertising or marketing purposes.
 
-**Changes to This Policy**
+## Data Security
 
-We may update this Data Privacy Policy to reflect changes in our practices or for other operational, legal, or regulatory reasons. We will provide notice of any material changes.
+Vault data stored by Password Manager is encrypted locally on your device.
 
-**Contact Us**
+Data transmitted to Firebase services is encrypted in transit. However, no method of electronic storage or transmission is completely secure, and we cannot guarantee absolute security.
 
-If you have any questions, concerns, or requests regarding your data privacy, please contact us at [mehershubham.work@gmail.com](mailto:mehershubham.work@gmail.com).
+## Data Retention and Deletion
 
-Thank you for using Password Manager!
+Your vault data remains on your device until you delete it. You can delete individual vault entries and tags inside the app. You can also remove locally stored app data by uninstalling the app or clearing the app’s data from your device settings.
+
+Password Manager does not maintain a server-side user account or cloud copy of your vault data.
+
+Firebase Analytics and Crashlytics data is retained according to Google Firebase’s data retention policies.
+
+## Children’s Privacy
+
+Password Manager is not directed to children under 13. The app is intended for users aged 13 and above.
+
+We do not knowingly collect personal information from children under 13. If you believe a child has provided personal information through the app, please contact us.
+
+## Links to Other Sites
+
+Password Manager may contain links to external websites, including privacy policy pages for third-party services. These external sites are not operated by us. We recommend reviewing their privacy policies before using those services.
+
+## Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated “Last updated” date.
+
+## Contact Us
+
+If you have questions or concerns about this Privacy Policy, contact us at:
+
+[mehershubham.work@gmail.com](mailto:mehershubham.work@gmail.com)
